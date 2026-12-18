@@ -1,0 +1,1040 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <TableLayout
+        android:layout_width="371dp"
+        android:layout_height="371dp"
+        android:background="#0F0E0E"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <TextView
+                android:id="@+id/t00"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginLeft="4dp"
+                android:layout_marginTop="4dp"
+                android:background="#FFFFFF"
+                android:text="0"
+                android:textAlignment="center"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/t01"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginLeft="2dp"
+                android:layout_marginTop="4dp"
+                android:background="#FFFFFF"
+                android:text="0"
+                android:textAlignment="center"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/t02"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginLeft="2dp"
+                android:layout_marginTop="4dp"
+                android:background="#FFFFFF"
+                android:text="0"
+                android:textAlignment="center"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/t03"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginLeft="4dp"
+                android:layout_marginTop="4dp"
+                android:background="#FFFFFF"
+                android:text="0"
+                android:textAlignment="center"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/t04"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginLeft="2dp"
+                android:layout_marginTop="4dp"
+                android:background="#FFFFFF"
+                android:text="0"
+                android:textAlignment="center"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/t05"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginLeft="2dp"
+                android:layout_marginTop="4dp"
+                android:background="#FFFFFF"
+                android:text="0"
+                android:textAlignment="center"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/t06"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginLeft="4dp"
+                android:layout_marginTop="4dp"
+                android:background="#FFFFFF"
+                android:text="0"
+                android:textAlignment="center"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/t07"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginLeft="2dp"
+                android:layout_marginTop="4dp"
+                android:background="#FFFFFF"
+                android:text="0"
+                android:textAlignment="center"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/t08"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginLeft="2dp"
+                android:layout_marginTop="4dp"
+                android:background="#FFFFFF"
+                android:text="0"
+                android:textAlignment="center"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+        </TableRow>
+
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <TextView
+                android:id="@+id/t10"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginLeft="4dp"
+                android:layout_marginTop="2dp"
+                android:background="#FFFFFF"
+                android:text="0"
+                android:textAlignment="center"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/t11"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginLeft="2dp"
+                android:layout_marginTop="2dp"
+                android:background="#FFFFFF"
+                android:text="0"
+                android:textAlignment="center"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/t12"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginLeft="2dp"
+                android:layout_marginTop="2dp"
+                android:background="#FFFFFF"
+                android:text="0"
+                android:textAlignment="center"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/t13"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginLeft="4dp"
+                android:layout_marginTop="2dp"
+                android:background="#FFFFFF"
+                android:text="0"
+                android:textAlignment="center"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/t14"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginLeft="2dp"
+                android:layout_marginTop="2dp"
+                android:background="#FFFFFF"
+                android:text="0"
+                android:textAlignment="center"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/t15"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginLeft="2dp"
+                android:layout_marginTop="2dp"
+                android:background="#FFFFFF"
+                android:text="0"
+                android:textAlignment="center"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/t16"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginLeft="4dp"
+                android:layout_marginTop="2dp"
+                android:background="#FFFFFF"
+                android:text="0"
+                android:textAlignment="center"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/t17"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginLeft="2dp"
+                android:layout_marginTop="2dp"
+                android:background="#FFFFFF"
+                android:text="0"
+                android:textAlignment="center"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/t18"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginLeft="2dp"
+                android:layout_marginTop="2dp"
+                android:background="#FFFFFF"
+                android:text="0"
+                android:textAlignment="center"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+        </TableRow>
+
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <TextView
+                android:id="@+id/t20"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginLeft="4dp"
+                android:layout_marginTop="2dp"
+                android:background="#FFFFFF"
+                android:text="0"
+                android:textAlignment="center"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/t21"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginLeft="2dp"
+                android:layout_marginTop="2dp"
+                android:background="#FFFFFF"
+                android:text="0"
+                android:textAlignment="center"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/t22"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginLeft="2dp"
+                android:layout_marginTop="2dp"
+                android:background="#FFFFFF"
+                android:text="0"
+                android:textAlignment="center"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/t23"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginLeft="4dp"
+                android:layout_marginTop="2dp"
+                android:background="#FFFFFF"
+                android:text="0"
+                android:textAlignment="center"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/t24"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginLeft="2dp"
+                android:layout_marginTop="2dp"
+                android:background="#FFFFFF"
+                android:text="0"
+                android:textAlignment="center"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/t25"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginLeft="2dp"
+                android:layout_marginTop="2dp"
+                android:background="#FFFFFF"
+                android:text="0"
+                android:textAlignment="center"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/t26"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginLeft="4dp"
+                android:layout_marginTop="2dp"
+                android:background="#FFFFFF"
+                android:text="0"
+                android:textAlignment="center"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/t27"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginLeft="2dp"
+                android:layout_marginTop="2dp"
+                android:background="#FFFFFF"
+                android:text="0"
+                android:textAlignment="center"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/t28"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginLeft="2dp"
+                android:layout_marginTop="2dp"
+                android:background="#FFFFFF"
+                android:text="0"
+                android:textAlignment="center"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+        </TableRow>
+
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <TextView
+                android:id="@+id/t30"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginLeft="4dp"
+                android:layout_marginTop="4dp"
+                android:background="#FFFFFF"
+                android:text="0"
+                android:textAlignment="center"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/t31"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginLeft="2dp"
+                android:layout_marginTop="4dp"
+                android:background="#FFFFFF"
+                android:text="0"
+                android:textAlignment="center"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/t32"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginLeft="2dp"
+                android:layout_marginTop="4dp"
+                android:background="#FFFFFF"
+                android:text="0"
+                android:textAlignment="center"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/t33"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginLeft="4dp"
+                android:layout_marginTop="4dp"
+                android:background="#FFFFFF"
+                android:text="0"
+                android:textAlignment="center"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/t34"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginLeft="2dp"
+                android:layout_marginTop="4dp"
+                android:background="#FFFFFF"
+                android:text="0"
+                android:textAlignment="center"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/t35"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginLeft="2dp"
+                android:layout_marginTop="4dp"
+                android:background="#FFFFFF"
+                android:text="0"
+                android:textAlignment="center"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/t36"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginLeft="4dp"
+                android:layout_marginTop="4dp"
+                android:background="#FFFFFF"
+                android:text="0"
+                android:textAlignment="center"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/t37"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginLeft="2dp"
+                android:layout_marginTop="4dp"
+                android:background="#FFFFFF"
+                android:text="0"
+                android:textAlignment="center"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/t38"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginLeft="2dp"
+                android:layout_marginTop="4dp"
+                android:background="#FFFFFF"
+                android:text="0"
+                android:textAlignment="center"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+        </TableRow>
+
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <TextView
+                android:id="@+id/t40"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginLeft="4dp"
+                android:layout_marginTop="2dp"
+                android:background="#FFFFFF"
+                android:text="0"
+                android:textAlignment="center"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/t41"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginLeft="2dp"
+                android:layout_marginTop="2dp"
+                android:background="#FFFFFF"
+                android:text="0"
+                android:textAlignment="center"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/t42"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginLeft="2dp"
+                android:layout_marginTop="2dp"
+                android:background="#FFFFFF"
+                android:text="0"
+                android:textAlignment="center"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/t43"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginLeft="4dp"
+                android:layout_marginTop="2dp"
+                android:background="#FFFFFF"
+                android:text="0"
+                android:textAlignment="center"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/t44"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginLeft="2dp"
+                android:layout_marginTop="2dp"
+                android:background="#FFFFFF"
+                android:text="0"
+                android:textAlignment="center"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/t45"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginLeft="2dp"
+                android:layout_marginTop="2dp"
+                android:background="#FFFFFF"
+                android:text="0"
+                android:textAlignment="center"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/t46"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginLeft="4dp"
+                android:layout_marginTop="2dp"
+                android:background="#FFFFFF"
+                android:text="0"
+                android:textAlignment="center"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/t47"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginLeft="2dp"
+                android:layout_marginTop="2dp"
+                android:background="#FFFFFF"
+                android:text="0"
+                android:textAlignment="center"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/t48"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginLeft="2dp"
+                android:layout_marginTop="2dp"
+                android:background="#FFFFFF"
+                android:text="0"
+                android:textAlignment="center"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+        </TableRow>
+
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <TextView
+                android:id="@+id/t50"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginLeft="4dp"
+                android:layout_marginTop="2dp"
+                android:background="#FFFFFF"
+                android:text="0"
+                android:textAlignment="center"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/t51"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginLeft="2dp"
+                android:layout_marginTop="2dp"
+                android:background="#FFFFFF"
+                android:text="0"
+                android:textAlignment="center"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/t52"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginLeft="2dp"
+                android:layout_marginTop="2dp"
+                android:background="#FFFFFF"
+                android:text="0"
+                android:textAlignment="center"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/t53"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginLeft="4dp"
+                android:layout_marginTop="2dp"
+                android:background="#FFFFFF"
+                android:text="0"
+                android:textAlignment="center"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/t54"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginLeft="2dp"
+                android:layout_marginTop="2dp"
+                android:background="#FFFFFF"
+                android:text="0"
+                android:textAlignment="center"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/t55"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginLeft="2dp"
+                android:layout_marginTop="2dp"
+                android:background="#FFFFFF"
+                android:text="0"
+                android:textAlignment="center"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/t56"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginLeft="4dp"
+                android:layout_marginTop="2dp"
+                android:background="#FFFFFF"
+                android:text="0"
+                android:textAlignment="center"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/t57"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginLeft="2dp"
+                android:layout_marginTop="2dp"
+                android:background="#FFFFFF"
+                android:text="0"
+                android:textAlignment="center"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/t58"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginLeft="2dp"
+                android:layout_marginTop="2dp"
+                android:background="#FFFFFF"
+                android:text="0"
+                android:textAlignment="center"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+        </TableRow>
+
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" >
+
+            <TextView
+                android:id="@+id/t60"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginLeft="4dp"
+                android:layout_marginTop="4dp"
+                android:background="#FFFFFF"
+                android:text="0"
+                android:textAlignment="center"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/t61"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginLeft="2dp"
+                android:layout_marginTop="4dp"
+                android:background="#FFFFFF"
+                android:text="0"
+                android:textAlignment="center"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/t62"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginLeft="2dp"
+                android:layout_marginTop="4dp"
+                android:background="#FFFFFF"
+                android:text="0"
+                android:textAlignment="center"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/t63"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginLeft="4dp"
+                android:layout_marginTop="4dp"
+                android:background="#FFFFFF"
+                android:text="0"
+                android:textAlignment="center"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/t64"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginLeft="2dp"
+                android:layout_marginTop="4dp"
+                android:background="#FFFFFF"
+                android:text="0"
+                android:textAlignment="center"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/t65"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginLeft="2dp"
+                android:layout_marginTop="4dp"
+                android:background="#FFFFFF"
+                android:text="0"
+                android:textAlignment="center"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/t66"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginLeft="4dp"
+                android:layout_marginTop="4dp"
+                android:background="#FFFFFF"
+                android:text="0"
+                android:textAlignment="center"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/t67"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginLeft="2dp"
+                android:layout_marginTop="4dp"
+                android:background="#FFFFFF"
+                android:text="0"
+                android:textAlignment="center"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/t68"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginLeft="2dp"
+                android:layout_marginTop="4dp"
+                android:background="#FFFFFF"
+                android:text="0"
+                android:textAlignment="center"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+        </TableRow>
+
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" >
+
+            <TextView
+                android:id="@+id/t70"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginLeft="4dp"
+                android:layout_marginTop="2dp"
+                android:background="#FFFFFF"
+                android:text="0"
+                android:textAlignment="center"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/t71"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginLeft="2dp"
+                android:layout_marginTop="2dp"
+                android:background="#FFFFFF"
+                android:text="0"
+                android:textAlignment="center"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/t72"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginLeft="2dp"
+                android:layout_marginTop="2dp"
+                android:background="#FFFFFF"
+                android:text="0"
+                android:textAlignment="center"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/t73"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginLeft="4dp"
+                android:layout_marginTop="2dp"
+                android:background="#FFFFFF"
+                android:text="0"
+                android:textAlignment="center"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/t74"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginLeft="2dp"
+                android:layout_marginTop="2dp"
+                android:background="#FFFFFF"
+                android:text="0"
+                android:textAlignment="center"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/t75"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginLeft="2dp"
+                android:layout_marginTop="2dp"
+                android:background="#FFFFFF"
+                android:text="0"
+                android:textAlignment="center"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/t76"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginLeft="4dp"
+                android:layout_marginTop="2dp"
+                android:background="#FFFFFF"
+                android:text="0"
+                android:textAlignment="center"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/t77"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginLeft="2dp"
+                android:layout_marginTop="2dp"
+                android:background="#FFFFFF"
+                android:text="0"
+                android:textAlignment="center"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/t78"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginLeft="2dp"
+                android:layout_marginTop="2dp"
+                android:background="#FFFFFF"
+                android:text="0"
+                android:textAlignment="center"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+        </TableRow>
+
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="match_parent" >
+
+            <TextView
+                android:id="@+id/t80"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginLeft="4dp"
+                android:layout_marginTop="2dp"
+                android:background="#FFFFFF"
+                android:text="0"
+                android:textAlignment="center"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/t81"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginLeft="2dp"
+                android:layout_marginTop="2dp"
+                android:background="#FFFFFF"
+                android:text="0"
+                android:textAlignment="center"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/t82"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginLeft="2dp"
+                android:layout_marginTop="2dp"
+                android:background="#FFFFFF"
+                android:text="0"
+                android:textAlignment="center"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/t83"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginLeft="4dp"
+                android:layout_marginTop="2dp"
+                android:background="#FFFFFF"
+                android:text="0"
+                android:textAlignment="center"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/t84"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginLeft="2dp"
+                android:layout_marginTop="2dp"
+                android:background="#FFFFFF"
+                android:text="0"
+                android:textAlignment="center"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/t85"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginLeft="2dp"
+                android:layout_marginTop="2dp"
+                android:background="#FFFFFF"
+                android:text="0"
+                android:textAlignment="center"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/t86"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginLeft="4dp"
+                android:layout_marginTop="2dp"
+                android:background="#FFFFFF"
+                android:text="0"
+                android:textAlignment="center"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/t87"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginLeft="2dp"
+                android:layout_marginTop="2dp"
+                android:background="#FFFFFF"
+                android:text="0"
+                android:textAlignment="center"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/t88"
+                android:layout_width="38dp"
+                android:layout_height="38dp"
+                android:layout_marginLeft="2dp"
+                android:layout_marginTop="2dp"
+                android:background="#FFFFFF"
+                android:text="0"
+                android:textAlignment="center"
+                android:textSize="28sp"
+                android:textStyle="bold" />
+        </TableRow>
+
+    </TableLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
