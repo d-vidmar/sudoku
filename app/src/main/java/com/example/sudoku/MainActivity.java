@@ -1,7 +1,10 @@
 package com.example.sudoku;
 
+import android.graphics.Color;
+import android.media.MediaCodec;
 import android.os.Bundle;
 import android.view.View;
+import android.widget.LinearLayout;
 import android.widget.TableLayout;
 import android.widget.TableRow;
 import android.widget.TextView;
@@ -13,6 +16,8 @@ import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 
 public class MainActivity extends AppCompatActivity {
+
+    static int izbranoSt = 1;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -35,11 +40,28 @@ public class MainActivity extends AppCompatActivity {
                 tv.setOnClickListener(new View.OnClickListener() {
                     @Override
                     public void onClick(View v) {
-                        tv.setText("X"); //test
+                        tv.setText(""+izbranoSt);
                     }
                 });
             }
         }
+
+        LinearLayout izborSt = findViewById(R.id.izborStevil);
+        for(int i=0; i<izborSt.getChildCount(); i++){
+            TextView textSt = (TextView) izborSt.getChildAt(i);
+            textSt.setBackgroundColor(Color.WHITE);
+            textSt.setClickable(true);
+            textSt.setOnClickListener(new View.OnClickListener() {
+                @Override
+                public void onClick(View v) {
+                    TextView prejsneIzbranoSt = (TextView) izborSt.getChildAt(izbranoSt-1);
+                    prejsneIzbranoSt.setBackgroundColor(Color.WHITE);
+                    izbranoSt = Integer.parseInt(textSt.getText().toString());
+                    textSt.setBackgroundColor(Color.CYAN);
+                }
+            });
+        }
+
 
 
     }
