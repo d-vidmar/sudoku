@@ -4,10 +4,12 @@ import android.graphics.Color;
 import android.media.MediaCodec;
 import android.os.Bundle;
 import android.view.View;
+import android.widget.Button;
 import android.widget.LinearLayout;
 import android.widget.TableLayout;
 import android.widget.TableRow;
 import android.widget.TextView;
+import android.widget.Toast;
 
 import androidx.activity.EdgeToEdge;
 import androidx.appcompat.app.AppCompatActivity;
@@ -25,6 +27,7 @@ public class MainActivity extends AppCompatActivity {
     static int izbranoSt = 1;
     static int[][] sudoku = new int[9][9];
     static int[][] sudokuResitev = new int[9][9];
+    static int[][] uporabnikovVnos = new int[9][9];
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -37,10 +40,27 @@ public class MainActivity extends AppCompatActivity {
             return insets;
         });
 
+        Button checkBtn = findViewById(R.id.check);
+        checkBtn.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                Toast toast;
+                if(jePravilno(uporabnikovVnos,sudokuResitev)) {
+                    toast = Toast.makeText(MainActivity.this, "Pravilno!", Toast.LENGTH_SHORT);
+                    toast.show();
+                }
+                else{
+                    toast = Toast.makeText(MainActivity.this, "Narobe!", Toast.LENGTH_SHORT);
+                    toast.show();
+                }
+            }
+        });
+
         //polnjenje sudokuja
         TableLayout tl = findViewById(R.id.tableLayout);
         sudoku = vrniSudoku("sudoku1.txt");
         sudokuResitev = vrniSudoku("sudoku1R.txt");
+        uporabnikovVnos = vrniSudoku("sudoku1.txt");
         for(int i=0; i<tl.getChildCount(); i++){
             TableRow tr = (TableRow) tl.getChildAt(i);
             for(int j=0; j<tr.getChildCount(); j++){
@@ -53,10 +73,13 @@ public class MainActivity extends AppCompatActivity {
                 tv.setText(""); //stevila, ki jih vnasa uporabnik
                 tv.setTextColor(Color.rgb(160,160,160));
                 tv.setClickable(true);
+                int finalI = i;
+                int finalJ = j;
                 tv.setOnClickListener(new View.OnClickListener() {
                     @Override
                     public void onClick(View v) {
                         tv.setText(""+izbranoSt);
+                        uporabnikovVnos[finalI][finalJ]=izbranoSt;
                     }
                 });
             }
