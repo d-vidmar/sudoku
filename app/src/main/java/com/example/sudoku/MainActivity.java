@@ -1,10 +1,11 @@
 package com.example.sudoku;
 
+import android.content.Intent;
 import android.graphics.Color;
-import android.media.MediaCodec;
 import android.os.Bundle;
 import android.view.View;
 import android.widget.Button;
+import android.widget.Chronometer;
 import android.widget.LinearLayout;
 import android.widget.TableLayout;
 import android.widget.TableRow;
@@ -18,9 +19,9 @@ import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 
 import java.io.BufferedReader;
-import java.io.FileNotFoundException;
-import java.io.FileReader;
 import java.io.InputStreamReader;
+import java.util.Timer;
+import java.util.TimerTask;
 
 public class MainActivity extends AppCompatActivity {
 
@@ -28,6 +29,10 @@ public class MainActivity extends AppCompatActivity {
     static int[][] sudoku = new int[9][9];
     static int[][] sudokuResitev = new int[9][9];
     static int[][] uporabnikovVnos = new int[9][9];
+
+
+    static int solvingTime = 0;
+    Timer timer;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -40,19 +45,34 @@ public class MainActivity extends AppCompatActivity {
             return insets;
         });
 
-        Button checkBtn = findViewById(R.id.check);
-        checkBtn.setOnClickListener(new View.OnClickListener() {
+        //timer
+        TextView textTimer = findViewById(R.id.timerText);
+        timer = new Timer();
+        TimerTask timertask = new TimerTask() {
+            @Override
+            public void run() {
+                MainActivity.this.runOnUiThread(new Runnable() {
+                    @Override
+                    public void run() {
+                        solvingTime++;
+                        int s=solvingTime%60;
+                        int m=solvingTime/60;
+                        if(m>0)
+                            textTimer.setText(m+"min "+s+"s");
+                        else
+                            textTimer.setText(s+"s");
+                    }
+                });
+            }
+        };
+        timer.schedule(timertask,1000,1000);
+
+
+        Button stopBtn = findViewById(R.id.stopButton);
+        stopBtn.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
-                Toast toast;
-                if(jePravilno(uporabnikovVnos,sudokuResitev)) {
-                    toast = Toast.makeText(MainActivity.this, "Pravilno!", Toast.LENGTH_SHORT);
-                    toast.show();
-                }
-                else{
-                    toast = Toast.makeText(MainActivity.this, "Narobe!", Toast.LENGTH_SHORT);
-                    toast.show();
-                }
+                timer.cancel();
             }
         });
 
@@ -80,6 +100,10 @@ public class MainActivity extends AppCompatActivity {
                     public void onClick(View v) {
                         tv.setText(""+izbranoSt);
                         uporabnikovVnos[finalI][finalJ]=izbranoSt;
+                        if(jePravilno(uporabnikovVnos,sudokuResitev)) {
+                            goToResults();
+                            timer.cancel();
+                        }
                     }
                 });
             }
@@ -94,7 +118,7 @@ public class MainActivity extends AppCompatActivity {
             textSt.setOnClickListener(new View.OnClickListener() {
                 @Override
                 public void onClick(View v) {
-                    TextView prejsneIzbranoSt = (TextView) izborSt.getChildAt(izbranoSt-1);
+                    TextView prejsneIzbranoSt = (TextView) izborSt.getChildAt(izbranoSt - 1);
                     prejsneIzbranoSt.setBackgroundColor(Color.TRANSPARENT);
                     izbranoSt = Integer.parseInt(textSt.getText().toString());
                     textSt.setBackgroundColor(Color.WHITE);
@@ -131,6 +155,13 @@ public class MainActivity extends AppCompatActivity {
             }
         }
         return true;
+    }
+
+    public void goToResults(){
+        Intent intent = new Intent(this, ResultsActivity.class);
+        intent.addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP | Intent.FLAG_ACTIVITY_SINGLE_TOP);
+        intent.putExtra("solvingtime",solvingTime);
+        startActivity(intent);
     }
 
 }
