@@ -113,15 +113,16 @@ public class MainActivity extends AppCompatActivity {
         LinearLayout izborSt = findViewById(R.id.izborStevil);
         for(int i=0; i<izborSt.getChildCount(); i++){
             TextView textSt = (TextView) izborSt.getChildAt(i);
-            textSt.setBackgroundColor(Color.TRANSPARENT);
             textSt.setClickable(true);
             textSt.setOnClickListener(new View.OnClickListener() {
                 @Override
                 public void onClick(View v) {
                     TextView prejsneIzbranoSt = (TextView) izborSt.getChildAt(izbranoSt - 1);
                     prejsneIzbranoSt.setBackgroundColor(Color.TRANSPARENT);
+                    prejsneIzbranoSt.setTextColor(Color.BLACK);
                     izbranoSt = Integer.parseInt(textSt.getText().toString());
-                    textSt.setBackgroundColor(Color.WHITE);
+                    textSt.setBackgroundColor(Color.rgb(60,80,180));
+                    textSt.setTextColor(Color.WHITE);
                 }
             });
         }
