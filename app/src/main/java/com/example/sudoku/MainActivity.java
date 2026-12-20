@@ -1,11 +1,15 @@
 package com.example.sudoku;
 
+import static android.view.View.INVISIBLE;
+import static android.view.View.VISIBLE;
+
 import android.content.Intent;
 import android.graphics.Color;
 import android.os.Bundle;
 import android.view.View;
 import android.widget.Button;
 import android.widget.Chronometer;
+import android.widget.ImageButton;
 import android.widget.LinearLayout;
 import android.widget.TableLayout;
 import android.widget.TableRow;
@@ -14,6 +18,7 @@ import android.widget.Toast;
 
 import androidx.activity.EdgeToEdge;
 import androidx.appcompat.app.AppCompatActivity;
+import androidx.constraintlayout.widget.ConstraintLayout;
 import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
@@ -30,7 +35,7 @@ public class MainActivity extends AppCompatActivity {
     static int[][] sudokuResitev = new int[9][9];
     static int[][] uporabnikovVnos = new int[9][9];
 
-
+    static boolean paused = false;
     static int solvingTime = 0;
     Timer timer;
 
@@ -68,11 +73,44 @@ public class MainActivity extends AppCompatActivity {
         timer.schedule(timertask,1000,1000);
 
 
-        Button stopBtn = findViewById(R.id.stopButton);
-        stopBtn.setOnClickListener(new View.OnClickListener() {
+        //pause menu
+        ImageButton pauseBtn = findViewById(R.id.pauseButton);
+        ImageButton resumeBtn = findViewById(R.id.resumeButton);
+        ConstraintLayout pauseMenu = findViewById(R.id.pauseMenu);
+        pauseMenu.setVisibility(INVISIBLE);
+        pauseBtn.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
                 timer.cancel();
+                pauseMenu.setVisibility(VISIBLE);
+                paused=true;
+            }
+        });
+        resumeBtn.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                pauseMenu.setVisibility(INVISIBLE);
+                //resume timer
+                timer = new Timer();
+                TimerTask task = new TimerTask() {
+                    @Override
+                    public void run() {
+                        MainActivity.this.runOnUiThread(new Runnable() {
+                            @Override
+                            public void run() {
+                                solvingTime++;
+                                int s=solvingTime%60;
+                                int m=solvingTime/60;
+                                if(m>0)
+                                    textTimer.setText(m+"min "+s+"s");
+                                else
+                                    textTimer.setText(s+"s");
+                            }
+                        });
+                    }
+                };
+                timer.schedule(task,0,1000);
+                paused=false;
             }
         });
 
@@ -98,6 +136,8 @@ public class MainActivity extends AppCompatActivity {
                 tv.setOnClickListener(new View.OnClickListener() {
                     @Override
                     public void onClick(View v) {
+                        if(paused) //ne naredi nic
+                            return;
                         tv.setText(""+izbranoSt);
                         uporabnikovVnos[finalI][finalJ]=izbranoSt;
                         if(jePravilno(uporabnikovVnos,sudokuResitev)) {
@@ -117,6 +157,8 @@ public class MainActivity extends AppCompatActivity {
             textSt.setOnClickListener(new View.OnClickListener() {
                 @Override
                 public void onClick(View v) {
+                    if(paused) //ne naredi nic
+                        return;
                     TextView prejsneIzbranoSt = (TextView) izborSt.getChildAt(izbranoSt - 1);
                     prejsneIzbranoSt.setBackgroundColor(Color.TRANSPARENT);
                     prejsneIzbranoSt.setTextColor(Color.BLACK);
