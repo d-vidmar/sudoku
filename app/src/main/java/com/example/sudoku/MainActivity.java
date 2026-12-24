@@ -7,14 +7,11 @@ import android.content.Intent;
 import android.graphics.Color;
 import android.os.Bundle;
 import android.view.View;
-import android.widget.Button;
-import android.widget.Chronometer;
 import android.widget.ImageButton;
 import android.widget.LinearLayout;
 import android.widget.TableLayout;
 import android.widget.TableRow;
 import android.widget.TextView;
-import android.widget.Toast;
 
 import androidx.activity.EdgeToEdge;
 import androidx.appcompat.app.AppCompatActivity;
@@ -115,10 +112,12 @@ public class MainActivity extends AppCompatActivity {
         });
 
         //polnjenje sudokuja
+        String datoteka = "easy/sudoku1.txt";
+        String datotekaResitev = "easy/sudoku1R.txt";
         TableLayout tl = findViewById(R.id.tableLayout);
-        sudoku = vrniSudoku("sudoku1.txt");
-        sudokuResitev = vrniSudoku("sudoku1R.txt");
-        uporabnikovVnos = vrniSudoku("sudoku1.txt");
+        sudoku = vrniSudoku(datoteka);
+        sudokuResitev = vrniSudoku(datotekaResitev);
+        uporabnikovVnos = vrniSudoku(datoteka);
         for(int i=0; i<tl.getChildCount(); i++){
             TableRow tr = (TableRow) tl.getChildAt(i);
             for(int j=0; j<tr.getChildCount(); j++){
