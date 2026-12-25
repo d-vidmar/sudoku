@@ -1188,7 +1188,7 @@
         android:layout_marginStart="32dp"
         android:background="#00FFFFFF"
         android:scaleType="fitStart"
-        android:tint="#FFFFFF"
+        app:tint="#FFFFFF"
         app:layout_constraintBottom_toBottomOf="@+id/textView3"
         app:layout_constraintStart_toStartOf="@+id/textView3"
         app:layout_constraintTop_toTopOf="@+id/textView3"
@@ -1209,32 +1209,45 @@
         app:layout_constraintTop_toBottomOf="@+id/textView3"
         tools:visibility="visible">
 
-        <Button
-            android:id="@+id/exitButton"
+        <TextView
+            android:id="@+id/textView4"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_marginStart="16dp"
+            android:layout_marginTop="16dp"
             android:layout_marginEnd="16dp"
-            android:layout_marginBottom="32dp"
-            android:backgroundTint="#D9544B"
-            android:text="EXIT"
-            android:textSize="24sp"
-            android:textStyle="bold"
-            app:layout_constraintBottom_toTopOf="@+id/resumeButton"
+            android:text="@string/navodila"
+            android:textAlignment="textStart"
+            android:textColor="@color/white"
+            android:textSize="20sp"
             app:layout_constraintEnd_toEndOf="parent"
-            app:layout_constraintStart_toStartOf="parent" />
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/textView6" />
+
+        <ImageButton
+            android:id="@+id/imageButton"
+            android:layout_width="64dp"
+            android:layout_height="64dp"
+            android:layout_marginStart="32dp"
+            android:layout_marginBottom="32dp"
+            android:backgroundTint="#00FFFFFF"
+            android:scaleType="fitCenter"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:srcCompat="@drawable/home"
+            app:tint="#FFFFFF" />
 
         <ImageButton
             android:id="@+id/resumeButton"
             android:layout_width="64dp"
             android:layout_height="64dp"
+            android:layout_marginEnd="32dp"
             android:layout_marginBottom="32dp"
             android:background="#00FFFFFF"
             android:scaleType="fitCenter"
-            android:tint="#FFFFFF"
+            app:tint="#FFFFFF"
             app:layout_constraintBottom_toBottomOf="parent"
             app:layout_constraintEnd_toEndOf="parent"
-            app:layout_constraintStart_toStartOf="parent"
             app:srcCompat="@drawable/play_button_arrowhead" />
 
         <TextView
@@ -1242,7 +1255,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginTop="8dp"
-            android:text="PAUSE"
+            android:text="@string/naslov_navodila"
             android:textAlignment="center"
             android:textColor="@color/white"
             android:textSize="44sp"

@@ -1,3 +1,8 @@
 <resources>
     <string name="app_name">Sudoku</string>
+    <string name="naslov_navodila">KAKO IGRATI?</string>
+    <string name="navodila">Cilj igre je zapolniti mrežo s številkami od 1 do 9.\n\n
+    - Vsaka vrstica mora vsebovati številke od 1 do 9 brez ponavljanja.\n\n
+    - Vsak stolpec mora vsebovati številke od 1 do 9 brez ponavljanja.\n\n
+    - Vsak kvadrat 3x3 mora vsebovati številke od 1 do 9 brez ponavljanja</string>
 </resources>
