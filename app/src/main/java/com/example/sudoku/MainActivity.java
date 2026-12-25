@@ -48,6 +48,8 @@ public class MainActivity extends AppCompatActivity {
         });
 
         //timer
+        solvingTime=0;
+        paused=false;
         TextView textTimer = findViewById(R.id.timerText);
         timer = new Timer();
         TimerTask timertask = new TimerTask() {
@@ -73,6 +75,7 @@ public class MainActivity extends AppCompatActivity {
         //pause menu
         ImageButton pauseBtn = findViewById(R.id.pauseButton);
         ImageButton resumeBtn = findViewById(R.id.resumeButton);
+        ImageButton homeBtn = findViewById(R.id.homeButton);
         ConstraintLayout pauseMenu = findViewById(R.id.pauseMenu);
         pauseMenu.setVisibility(INVISIBLE);
         pauseBtn.setOnClickListener(new View.OnClickListener() {
@@ -110,6 +113,13 @@ public class MainActivity extends AppCompatActivity {
                 paused=false;
             }
         });
+        homeBtn.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                goToStart();
+            }
+        });
+
 
         //polnjenje sudokuja
         String datoteka = "easy/sudoku1.txt";
@@ -203,6 +213,12 @@ public class MainActivity extends AppCompatActivity {
         Intent intent = new Intent(this, ResultsActivity.class);
         intent.addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP | Intent.FLAG_ACTIVITY_SINGLE_TOP);
         intent.putExtra("solvingtime",solvingTime);
+        startActivity(intent);
+    }
+
+    public void goToStart(){
+        Intent intent = new Intent(this, Start.class);
+        intent.addFlags(Intent.FLAG_ACTIVITY_CLEAR_TOP | Intent.FLAG_ACTIVITY_SINGLE_TOP);
         startActivity(intent);
     }
 
